@@ -1,0 +1,67 @@
+
+[
+  {
+    "id": 1001,
+    "timestamp": "2026-12-30T09:15:00Z",
+    "severity": "High",
+    "type": "Failed Login",
+    "host": "Windows-VM",
+    "description": "Multiple failed login attempts detected"
+  },
+  {
+    "id": 1002,
+    "timestamp": "2026-12-30T09:17:00Z",
+    "severity": "Medium",
+    "type": "Failed Login",
+    "host": "Windows-VM",
+    "description": "Failed authentication attempt"
+  },
+  {
+    "id": 1003,
+    "timestamp": "2026-12-30T10:05:00Z",
+    "severity": "High",
+    "type": "Suspicious Process",
+    "host": "Windows-VM",
+    "description": "Unusual PowerShell process activity"
+  },
+  {
+    "id": 1004,
+    "timestamp": "2026-12-30T10:20:00Z",
+    "severity": "Low",
+    "type": "Firewall Event",
+    "host": "Ubuntu-Server",
+    "description": "Inbound connection blocked"
+  },
+  {
+    "id": 1005,
+    "timestamp": "2026-12-30T11:10:00Z",
+    "severity": "Medium",
+    "type": "Failed Login",
+    "host": "Ubuntu-Server",
+    "description": "Failed SSH login attempt"
+  },
+  {
+    "id": 1006,
+    "timestamp": "2026-12-30T11:35:00Z",
+    "severity": "High",
+    "type": "Malware Detection",
+    "host": "Windows-VM",
+    "description": "Suspicious file flagged by antivirus"
+  },
+  {
+    "id": 1007,
+    "timestamp": "2026-12-30T12:00:00Z",
+    "severity": "Low",
+    "type": "Firewall Event",
+    "host": "Ubuntu-Server",
+    "description": "Inbound connection blocked"
+  },
+  {
+    "id": 1008,
+    "timestamp": "2026-12-30T12:25:00Z",
+    "severity": "High",
+    "type": "Failed Login",
+    "host": "Windows-VM",
+    "description": "Multiple failed login attempts detected"
+  }
+]
